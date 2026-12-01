@@ -5,6 +5,14 @@ Simulador espacial en primera persona para niños que empiezan a leer. Es un cue
 ## Nave Cóndor 2: multiversos
 Al terminar los 33 capítulos reales se abre un agujero de gusano hacia **Cristalia**, un universo imaginario de cristal con 30 misiones (geometría: cubo, tetraedro, octaedro, dodecaedro, icosaedro y prisma; multiplicación, tabla del 10, decenas, centenas, millares y millones). Todo lo imaginario está marcado; las filas «Dato real» son verdaderas.
 
+Al terminar Cristalia se abre **Acuaria**, un universo imaginario de agua (30 misiones más, guía: Brisa la medusa): ciclo del agua, estados del agua y animales marinos reales (ballena azul, pulpo, delfines, caballitos de mar, tiburón ballena…). Total: 93 misiones.
+
+### Evolución de la nave
+La Cóndor gana una pieza nueva según las misiones completadas (12 niveles: luces, paneles solares, antena, motores extra, escudo, anillo, telescopio, alas de cristal, estela arcoíris, vela de luz y halo). Cada mejora se muestra desde afuera con un dato real. Botón 🚀 «ver nave» para mirarla cuando quieras.
+
+### Retos de combustible
+Contar, sumar, restar, figuras, patrones, decenas a millones, tablas del 2, 5 y 10, multiplicar, dobles, mitades y cuartos, par/impar, mayor/menor/igual (>, <, =), leer la hora (en punto, y media, y cuarto), monedas colombianas y letra que falta.
+
 Botón con la nave (arriba a la derecha): ver la Cóndor-1 desde afuera, cerca del planeta o galaxia.
 
 ## Publicar en GitHub Pages (para instalarla)
